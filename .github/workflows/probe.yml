@@ -1,0 +1,48 @@
+name: probe
+
+# Hourly reachability of the public VPN Gate list. The result is committed into
+# this repository so a client can read it as a plain file: no API token, no rate
+# limit, and no scheduled job on a metered runner.
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: probe
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Measure the published list
+        run: python3 probe/gate_probe.py --limit 80 --workers 16 --out probe/latest.json
+
+      - name: Publish
+        run: |
+          set -eu
+          mkdir -p probe/history
+          stamp="$(date -u +%Y%m%dT%H%MZ)"
+          cp probe/latest.json "probe/history/${stamp}.json"
+          # Keep a week of hourly samples and drop the rest, so the repository
+          # does not grow without bound.
+          ls -1 probe/history | sort | head -n -168 | while read -r old; do
+            rm -f "probe/history/${old}"
+          done
+          git config user.name "gate-probe"
+          git config user.email "probe@903333.xyz"
+          git add probe
+          if git diff --cached --quiet; then
+            echo "nothing changed"
+            exit 0
+          fi
+          git commit -m "probe: ${stamp}"
+          git push
