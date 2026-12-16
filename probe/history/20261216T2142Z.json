@@ -1,0 +1,651 @@
+{
+  "gateway": "20.55.213.112",
+  "generated_at": "2026-12-16T21:42:58Z",
+  "median_ms": 164,
+  "probed": 80,
+  "reachable": 50,
+  "results": [
+    {
+      "connect_ms": 152,
+      "error": null,
+      "host": "219.100.37.224",
+      "label": "public-vpn-255",
+      "port": 443,
+      "reachable": true
+    },
+    {
+      "connect_ms": 160,
+      "error": null,
+      "host": "219.100.37.98",
+      "label": "public-vpn-108",
+      "port": 443,
+      "reachable": true
+    },
+    {
+      "connect_ms": 153,
+      "error": null,
+      "host": "219.100.37.217",
+      "label": "public-vpn-229",
+      "port": 443,
+      "reachable": true
+    },
+    {
+      "connect_ms": 163,
+      "error": null,
+      "host": "219.100.37.111",
+      "label": "public-vpn-157",
+      "port": 443,
+      "reachable": true
+    },
+    {
+      "connect_ms": 152,
+      "error": null,
+      "host": "219.100.37.92",
+      "label": "public-vpn-136",
+      "port": 443,
+      "reachable": true
+    },
+    {
+      "connect_ms": 157,
+      "error": null,
+      "host": "219.100.37.4",
+      "label": "public-vpn-40",
+      "port": 443,
+      "reachable": true
+    },
+    {
+      "connect_ms": 164,
+      "error": null,
+      "host": "219.100.37.6",
+      "label": "public-vpn-42",
+      "port": 443,
+      "reachable": true
+    },
+    {
+      "connect_ms": 158,
+      "error": null,
+      "host": "219.100.37.171",
+      "label": "public-vpn-235",
+      "port": 443,
+      "reachable": true
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "67.159.18.92",
+      "label": "vpn833806647",
+      "port": 1894,
+      "reachable": false
+    },
+    {
+      "connect_ms": 158,
+      "error": null,
+      "host": "219.100.37.103",
+      "label": "public-vpn-129",
+      "port": 443,
+      "reachable": true
+    },
+    {
+      "connect_ms": 152,
+      "error": null,
+      "host": "219.100.37.86",
+      "label": "public-vpn-109",
+      "port": 443,
+      "reachable": true
+    },
+    {
+      "connect_ms": 153,
+      "error": null,
+      "host": "219.100.37.58",
+      "label": "public-vpn-104",
+      "port": 443,
+      "reachable": true
+    },
+    {
+      "connect_ms": 152,
+      "error": null,
+      "host": "219.100.37.189",
+      "label": "public-vpn-239",
+      "port": 443,
+      "reachable": true
+    },
+    {
+      "connect_ms": 163,
+      "error": null,
+      "host": "219.100.37.223",
+      "label": "public-vpn-251",
+      "port": 443,
+      "reachable": true
+    },
+    {
+      "connect_ms": 158,
+      "error": null,
+      "host": "219.100.37.120",
+      "label": "public-vpn-151",
+      "port": 443,
+      "reachable": true
+    },
+    {
+      "connect_ms": 153,
+      "error": null,
+      "host": "219.100.37.63",
+      "label": "public-vpn-127",
+      "port": 443,
+      "reachable": true
+    },
+    {
+      "connect_ms": 159,
+      "error": null,
+      "host": "159.28.242.14",
+      "label": "vpn254588575",
+      "port": 1856,
+      "reachable": true
+    },
+    {
+      "connect_ms": 168,
+      "error": null,
+      "host": "111.106.171.215",
+      "label": "vpn564292167",
+      "port": 1941,
+      "reachable": true
+    },
+    {
+      "connect_ms": 158,
+      "error": null,
+      "host": "219.100.37.205",
+      "label": "public-vpn-238",
+      "port": 443,
+      "reachable": true
+    },
+    {
+      "connect_ms": 152,
+      "error": null,
+      "host": "219.100.37.192",
+      "label": "public-vpn-261",
+      "port": 443,
+      "reachable": true
+    },
+    {
+      "connect_ms": 174,
+      "error": null,
+      "host": "119.196.23.11",
+      "label": "vpn813440287",
+      "port": 1604,
+      "reachable": true
+    },
+    {
+      "connect_ms": 124,
+      "error": null,
+      "host": "31.43.129.131",
+      "label": "vpn313985146",
+      "port": 5555,
+      "reachable": true
+    },
+    {
+      "connect_ms": 161,
+      "error": null,
+      "host": "36.2.152.214",
+      "label": "vpn570604960",
+      "port": 1868,
+      "reachable": true
+    },
+    {
+      "connect_ms": 181,
+      "error": null,
+      "host": "14.72.158.13",
+      "label": "vpn798802330",
+      "port": 1933,
+      "reachable": true
+    },
+    {
+      "connect_ms": 169,
+      "error": null,
+      "host": "115.179.206.241",
+      "label": "laud",
+      "port": 443,
+      "reachable": true
+    },
+    {
+      "connect_ms": 177,
+      "error": null,
+      "host": "213.109.64.130",
+      "label": "vpn571765258",
+      "port": 1194,
+      "reachable": true
+    },
+    {
+      "connect_ms": 163,
+      "error": null,
+      "host": "219.100.37.2",
+      "label": "public-vpn-38",
+      "port": 443,
+      "reachable": true
+    },
+    {
+      "connect_ms": 153,
+      "error": null,
+      "host": "219.100.37.118",
+      "label": "public-vpn-145",
+      "port": 443,
+      "reachable": true
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "104.28.214.4",
+      "label": "vpn466865338",
+      "port": 1668,
+      "reachable": false
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "221.150.184.121",
+      "label": "vpn237755744",
+      "port": 995,
+      "reachable": false
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "118.159.108.111",
+      "label": "vpn767048713",
+      "port": 1281,
+      "reachable": false
+    },
+    {
+      "connect_ms": 178,
+      "error": null,
+      "host": "175.120.143.77",
+      "label": "vpn450966446",
+      "port": 995,
+      "reachable": true
+    },
+    {
+      "connect_ms": 176,
+      "error": null,
+      "host": "211.184.149.149",
+      "label": "vpn110532732",
+      "port": 995,
+      "reachable": true
+    },
+    {
+      "connect_ms": null,
+      "error": "ConnectionRefusedError",
+      "host": "112.165.183.127",
+      "label": "vpn825829141",
+      "port": 1952,
+      "reachable": false
+    },
+    {
+      "connect_ms": 178,
+      "error": null,
+      "host": "120.29.134.202",
+      "label": "vpn917497474",
+      "port": 1535,
+      "reachable": true
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "220.73.241.82",
+      "label": "vpn362987445",
+      "port": 1679,
+      "reachable": false
+    },
+    {
+      "connect_ms": 168,
+      "error": null,
+      "host": "111.234.171.25",
+      "label": "vpn544980346",
+      "port": 1910,
+      "reachable": true
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "119.64.168.108",
+      "label": "vpn454053944",
+      "port": 1849,
+      "reachable": false
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "112.149.154.145",
+      "label": "vpn713075533",
+      "port": 1518,
+      "reachable": false
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "210.250.96.123",
+      "label": "vpn181361369",
+      "port": 1366,
+      "reachable": false
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "111.217.28.203",
+      "label": "vpn188345165",
+      "port": 1448,
+      "reachable": false
+    },
+    {
+      "connect_ms": 173,
+      "error": null,
+      "host": "147.46.236.38",
+      "label": "vpn303811512",
+      "port": 1263,
+      "reachable": true
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "87.225.41.247",
+      "label": "vpn586465383",
+      "port": 1752,
+      "reachable": false
+    },
+    {
+      "connect_ms": 184,
+      "error": null,
+      "host": "140.111.148.17",
+      "label": "vpn713264157",
+      "port": 992,
+      "reachable": true
+    },
+    {
+      "connect_ms": 170,
+      "error": null,
+      "host": "126.214.226.73",
+      "label": "vpn665363301",
+      "port": 1838,
+      "reachable": true
+    },
+    {
+      "connect_ms": 177,
+      "error": null,
+      "host": "126.37.164.81",
+      "label": "vpn776845057",
+      "port": 1691,
+      "reachable": true
+    },
+    {
+      "connect_ms": 174,
+      "error": null,
+      "host": "221.147.206.95",
+      "label": "vpn120165977",
+      "port": 995,
+      "reachable": true
+    },
+    {
+      "connect_ms": 162,
+      "error": null,
+      "host": "223.219.7.183",
+      "label": "vpn449287030",
+      "port": 995,
+      "reachable": true
+    },
+    {
+      "connect_ms": 177,
+      "error": null,
+      "host": "153.134.204.217",
+      "label": "vpn802843515",
+      "port": 1498,
+      "reachable": true
+    },
+    {
+      "connect_ms": 155,
+      "error": null,
+      "host": "119.243.156.74",
+      "label": "vpn857992852",
+      "port": 1993,
+      "reachable": true
+    },
+    {
+      "connect_ms": 180,
+      "error": null,
+      "host": "185.82.197.157",
+      "label": "vpn551398027",
+      "port": 1531,
+      "reachable": true
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "106.137.121.195",
+      "label": "vpn199502043",
+      "port": 1671,
+      "reachable": false
+    },
+    {
+      "connect_ms": 123,
+      "error": null,
+      "host": "77.79.18.229",
+      "label": "vpn539804093",
+      "port": 1974,
+      "reachable": true
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "126.61.225.157",
+      "label": "vpn556011731",
+      "port": 1335,
+      "reachable": false
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "126.55.95.132",
+      "label": "vpn417780686",
+      "port": 1405,
+      "reachable": false
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "112.138.212.116",
+      "label": "vpn546302090",
+      "port": 1376,
+      "reachable": false
+    },
+    {
+      "connect_ms": 179,
+      "error": null,
+      "host": "182.220.175.209",
+      "label": "vpn368704878",
+      "port": 1511,
+      "reachable": true
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "119.105.51.28",
+      "label": "vpn744863113",
+      "port": 1499,
+      "reachable": false
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "39.110.15.218",
+      "label": "vpn842797867",
+      "port": 1517,
+      "reachable": false
+    },
+    {
+      "connect_ms": 175,
+      "error": null,
+      "host": "211.227.70.98",
+      "label": "vpn420936778",
+      "port": 995,
+      "reachable": true
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "14.44.69.223",
+      "label": "vpn146162492",
+      "port": 1897,
+      "reachable": false
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "221.155.179.130",
+      "label": "vpn289890087",
+      "port": 995,
+      "reachable": false
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "175.209.216.56",
+      "label": "vpn272455472",
+      "port": 995,
+      "reachable": false
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "183.96.128.95",
+      "label": "vpn283505669",
+      "port": 1553,
+      "reachable": false
+    },
+    {
+      "connect_ms": 174,
+      "error": null,
+      "host": "220.76.63.6",
+      "label": "vpn370723894",
+      "port": 1308,
+      "reachable": true
+    },
+    {
+      "connect_ms": 275,
+      "error": null,
+      "host": "61.7.71.71",
+      "label": "vpn320207104",
+      "port": 1305,
+      "reachable": true
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "86.102.9.8",
+      "label": "vpn312350919",
+      "port": 1484,
+      "reachable": false
+    },
+    {
+      "connect_ms": 174,
+      "error": null,
+      "host": "1.241.28.181",
+      "label": "vpn896340358",
+      "port": 1468,
+      "reachable": true
+    },
+    {
+      "connect_ms": 186,
+      "error": null,
+      "host": "103.226.77.183",
+      "label": "vpn128294131",
+      "port": 1957,
+      "reachable": true
+    },
+    {
+      "connect_ms": 177,
+      "error": null,
+      "host": "221.165.223.88",
+      "label": "vpn343390108",
+      "port": 995,
+      "reachable": true
+    },
+    {
+      "connect_ms": null,
+      "error": "ConnectionRefusedError",
+      "host": "121.190.16.201",
+      "label": "vpn503386821",
+      "port": 1645,
+      "reachable": false
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "14.35.186.161",
+      "label": "vpn540395112",
+      "port": 995,
+      "reachable": false
+    },
+    {
+      "connect_ms": 69,
+      "error": null,
+      "host": "47.141.29.68",
+      "label": "vpn435819101",
+      "port": 1845,
+      "reachable": true
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "175.123.66.109",
+      "label": "vpn496296722",
+      "port": 995,
+      "reachable": false
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "95.78.217.254",
+      "label": "vpn124826882",
+      "port": 995,
+      "reachable": false
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "77.35.188.113",
+      "label": "vpn545491773",
+      "port": 1739,
+      "reachable": false
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "195.189.17.18",
+      "label": "vpn901989310",
+      "port": 1803,
+      "reachable": false
+    },
+    {
+      "connect_ms": 221,
+      "error": null,
+      "host": "118.208.228.107",
+      "label": "vpn519976202",
+      "port": 1533,
+      "reachable": true
+    },
+    {
+      "connect_ms": null,
+      "error": "ConnectionRefusedError",
+      "host": "46.35.235.123",
+      "label": "vpn117066783",
+      "port": 1600,
+      "reachable": false
+    },
+    {
+      "connect_ms": null,
+      "error": "TimeoutError",
+      "host": "5.140.254.246",
+      "label": "vpn694509151",
+      "port": 1519,
+      "reachable": false
+    }
+  ],
+  "source": "https://www.vpngate.net/api/iphone/",
+  "vantage": "runnervmee2he"
+}
